@@ -1,0 +1,155 @@
+/* Reset & body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9fafb;
+    margin: 0;
+    padding: 20px;
+    color: #111827;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    margin-bottom: 16px;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+/* Table container */
+.table-container {
+    overflow-x: auto;
+    border-radius: 2px; /* sharper edges */
+    background-color: #fff;
+    margin-bottom: 24px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+    font-size: 0.92rem;
+}
+
+/* Table header */
+thead {
+    background-color: #111827;
+    color: #fff;
+}
+
+th, td {
+    padding: 6px 10px; /* slimmer cells */
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Striped rows */
+tbody tr:nth-child(even) {
+    background-color: #f3f4f6;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #e5e7eb;
+}
+
+/* Column alignment */
+td:nth-child(4), td:nth-child(5) { /* Quantity & Price */
+    text-align: right;
+}
+
+/* Action buttons */
+button {
+    padding: 4px 8px; /* smaller buttons */
+    border-radius: 2px; /* sharper edges */
+    border: none;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.edit-btn {
+    background-color: #2563eb;
+    color: #fff;
+    margin-right: 3px;
+}
+
+.edit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: #fff;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Form styling */
+form#add-item-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #fff;
+    padding: 12px;
+    border-radius: 2px; /* sharper edges */
+    max-width: 1000px;
+    margin: 0 auto 24px auto;
+}
+
+form#add-item-form input {
+    padding: 6px 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 2px; /* sharper edges */
+    font-size: 0.9rem;
+    flex: 1 1 140px;
+}
+
+form#add-item-form input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+form#add-item-form button#form-submit-btn {
+    background-color: #111827;
+    color: #fff;
+    padding: 6px 12px;
+}
+
+form#add-item-form button#form-submit-btn:hover {
+    background-color: #1f2937;
+}
+
+form#add-item-form button#form-cancel-btn {
+    background-color: #6b7280;
+    color: #fff;
+}
+
+form#add-item-form button#form-cancel-btn:hover {
+    background-color: #4b5563;
+}
+
+/* Form heading */
+h2 {
+    text-align: center;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    th, td {
+        padding: 4px 6px;
+    }
+    
+    form#add-item-form {
+        flex-direction: column;
+    }
+
+    form#add-item-form input {
+        flex: 1 1 100%;
+    }
+}

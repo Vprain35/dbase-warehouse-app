@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sports Warehouse Inventory</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Sports Warehouse Inventory</h1>
+
+    <!-- Inventory Table -->
+    <div class="table-container">
+        <table id="inventory-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Supplier</th>
+                    <th>Last Restocked</th>
+                    <th>Location</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="inventory-body">
+                <!-- JS will populate this -->
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Add/Edit Item Form -->
+    <h2 id="form-heading">Add New Item</h2>
+    <form id="add-item-form">
+        <input type="hidden" id="edit-id" name="id"> <!-- Hidden field for editing -->
+        <input name="name" placeholder="Name" required>
+        <input name="category" placeholder="Category" required>
+        <input name="quantity" type="number" placeholder="Quantity" required>
+        <input name="price" type="number" step="0.01" placeholder="Price" required>
+        <input name="supplier" placeholder="Supplier">
+        <input name="last_restocked" type="date" placeholder="Last Restocked">
+        <input name="location" placeholder="Location">
+        <button type="submit" id="form-submit-btn">Add Item</button>
+        <button type="button" id="form-cancel-btn" style="display:none;">Cancel Edit</button>
+    </form>
+
+    <!-- JavaScript -->
+    <script src="/script.js"></script>
+</body>
+</html>
